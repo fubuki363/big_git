@@ -5,8 +5,6 @@ Add another line.
 Add another line.
 Add something else.
 another line.
-<<<<<<< HEAD
 test line.
-=======
 also another line.
->>>>>>> feature1
+a new line.
